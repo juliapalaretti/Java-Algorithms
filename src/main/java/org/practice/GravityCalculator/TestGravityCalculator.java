@@ -1,7 +1,6 @@
-package org.practice;
-import org.practice.GravityCalculator.Gravity;
+package org.practice.GravityCalculator;
 
-public class Main {
+public class TestGravityCalculator {
     public static void main(String[] args) {
         Gravity gravity = new Gravity(10d, 0d, 0d);
         double finalPosition = gravity.computeFinalPosition();
